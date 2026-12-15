@@ -14,9 +14,9 @@ Untuk komputer Windows baharu sahaja, pasang Git dari https://git-scm.com/downlo
 
 Akaun yang disahkan ialah `mekidnais`. Repo asal ialah `EricTechPro/jarvis`; ia bukan repo milik Boss.
 
-Cipta repo **Private** bernama `jarvis-mekid` di https://github.com/new. Jangan tambah README, .gitignore atau lesen ketika mencipta kerana semuanya sudah ada dalam kod tempatan.
+Repo `mekidnais/jarvis-mekid` sudah dicipta dan kini Public. Jika mahu kod tidak kelihatan kepada orang lain, pemilik boleh menukar visibility melalui tetapan repo. Untuk repo baharu, pilih Private dan elakkan README/.gitignore/lesen awal kerana semuanya sudah ada dalam kod tempatan.
 
-Sambungan OpenBotGit kini menolak penciptaan repo dengan 403 kerana izin Administration: write belum tersedia. Pemilik akaun boleh meluluskan permintaan izin OpenBotGit melalui GitHub Settings > Applications > Installed GitHub Apps, atau mencipta repo kosong sendiri. Jangan kongsi token dalam chat.
+Akses repo diselesaikan melalui OpenBot > Marketplace > Apps > GitHub > Choose repositories: pasang OpenBotGit pada `mekidnais` dan pilih `jarvis-mekid`. Sambungan akaun sahaja tidak memberi akses automatik kepada semua repo baharu. Untuk penciptaan repo melalui OpenBot, izin Administration: write juga diperlukan; alternatifnya pemilik mencipta repo sendiri. Jangan kongsi token dalam chat.
 
 ## 3. Folder dan remote
 
@@ -52,7 +52,7 @@ Jika commit tersebut sudah disediakan, jangan buat sekali lagi. Jangan tambah .e
 git push -u origin main
 ```
 
-Jika Git Credential Manager membuka log masuk, gunakan akaun `mekidnais` melalui pelayar. Jangan tampal password atau token ke terminal/chat. Sambungan GitHub OpenBot dan log masuk Git tempatan ialah laluan kebenaran yang berbeza; jangan bertukar credential untuk memintas penolakan izin.
+Dalam persekitaran OpenBot ini, sambungan GitHub menyediakan credential kepada git. Jika push ditolak 403, semak Choose repositories dan izin OpenBotGit dahulu. Selepas akses repo diluluskan, `git push -u origin main` berjaya tanpa token manual. Jangan bertukar credential untuk memintas penolakan izin, dan jangan tampal password/token ke terminal atau chat.
 
 ## 6. Sahkan
 
