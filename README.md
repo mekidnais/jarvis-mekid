@@ -1,3 +1,7 @@
+# jarvis-mekid
+
+MEKID desktop JARVIS, based on EricTechPro/jarvis. Original project documentation and AGPL license are retained below. See [GitHub publishing guide](docs/GITHUB-MEKID.md) for this checkout.
+
 <div align="center">
 
 <img src="docs/art/jarvis-orb.gif" width="180" alt="JARVIS, a glowing orb of light that ripples as it speaks">
